@@ -1,0 +1,29 @@
+h1	{
+	color: blue;
+}
+
+ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            display: flex;
+}
+
+ul li a {
+            display: block;
+            color: white;
+            padding: 7px 16px;
+            text-decoration: none;
+}
+
+ul li a:hover {
+            background-color: rgb(196, 196, 196);
+            color: black;
+
+}
+
+ul li a.active {
+            color: black;
+            background-color: rgb(196, 196, 196);
+}
